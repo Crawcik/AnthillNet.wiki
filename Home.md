@@ -7,6 +7,7 @@
 * You can make **events**, that can be invoke by server or client
 * Calling server or other clients to **execute method**
 * Get **logs** of operations preformed by host
+* Create own **events** and **net_args**
 
 ### What settings can I change in it?
 * Change protocol to **UDP** or **TCP**
@@ -30,7 +31,7 @@ using System;
 
 public class Program : ILatency_NetEvent
 {
-    public const string myIP = "192.168.1.100";
+    public const string myIP = "192.168.1.100"; //Try to not use loopback ip (127.0.0.1), it could not work between two pc's
     public const ushort myPort = 7777;
 
     public static void Main() => new Program().Run();
