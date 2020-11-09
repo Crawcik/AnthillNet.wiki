@@ -19,7 +19,8 @@
 
 #### You can also use:
 1. Only _AnthillNet.Core_ namespace without _AnthillNet.Event_ and _AnthillNet_ namespace
-1. _AnthillNet.Core_ and _AnthillNet.Event_ namespace without _AnthillNet_
+2. _AnthillNet.Core_ and _AnthillNet.Event_ namespace without _AnthillNet_
+3. _AnthillNet.Unity_ in Unity Game Engine 
 
 #### Example code for server or client:
 ```cs
