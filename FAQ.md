@@ -3,7 +3,7 @@
 ### Questions
 **On what framework I can run this**
 - NETFramework 3.5 - 4.8
-- NETStandard 1.0 - 2.1
+- NETStandard 1.1 - 2.1
 - NETCoreApp 1.1 - 3.1
 - NET 5
 
@@ -11,7 +11,7 @@
 - Windows
 - Linux
 
-**What C# language version did it support:
+**What C# language version did it support:**
 - 7 (and higher)
 
 And I cannot for now test any other system like Android, but it should work
