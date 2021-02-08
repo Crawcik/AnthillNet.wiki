@@ -2,14 +2,14 @@
 
 ### Questions
 **On what framework I can run this**
-- NETFramework 3.5 - 4.8
+- NETFramework 2.0 - 4.8
 - NETStandard 1.1 - 2.1
 - NETCoreApp 1.1 - 3.1
 - NET 5
 
 **On what system it will run**
 - Windows
-- Linux
+- Most Linux Distro's
 
 **What C# language version did it support:**
 - 7 (and higher)
