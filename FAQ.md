@@ -19,7 +19,7 @@ And I cannot for now test any other system like Android, but it should work
 **Where can I implement it**
  - Unity (We've special namespace for that)
  - Flax (We've special namespace for that)
- - Basicly. In everything that's support frameworks, system, c# language showed above
+ - Basicly. In everything that's support frameworks, systems or c# language showed above
 
 **What do you plan to add to the library**
 - Everything is in "Projects" tab label in our repository, everything in the "To Do" will be added
